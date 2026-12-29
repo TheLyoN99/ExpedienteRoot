@@ -1,0 +1,1676 @@
+1
+00:00:00,040 --> 00:00:02,690
+Viernes, doce de mayo
+de dos mil diecisiete.
+
+2
+00:00:03,200 --> 00:00:06,430
+Son las diez de la mañana en la
+sede de Telefónica, en Madrid.
+
+3
+00:00:07,080 --> 00:00:09,410
+Y las pantallas empiezan
+a ponerse rojas.
+
+4
+00:00:09,860 --> 00:00:10,870
+No es un fallo.
+
+5
+00:00:11,200 --> 00:00:12,390
+Es un mensaje.
+
+6
+00:00:13,000 --> 00:00:15,250
+Tus archivos están secuestrados.
+
+7
+00:00:15,700 --> 00:00:19,150
+Paga trescientos dólares, o
+los pierdes para siempre.
+
+8
+00:00:20,240 --> 00:00:24,100
+En unas horas, el mismo mensaje
+aparece en hospitales, en fábricas de
+
+9
+00:00:24,120 --> 00:00:27,610
+coches, en estaciones de
+tren y en universidades.
+
+10
+00:00:27,800 --> 00:00:32,130
+Más de trescientos mil ordenadores
+en ciento cincuenta países.
+
+11
+00:00:32,420 --> 00:00:35,030
+Es el virus más rápido
+que se ha visto en años.
+
+12
+00:00:35,400 --> 00:00:37,030
+Nadie sabe cómo pararlo.
+
+13
+00:00:37,240 --> 00:00:42,330
+Y entonces, un chico de veintidós
+años, desde su habitación, lo frena.
+
+14
+00:00:42,660 --> 00:00:45,930
+Le cuesta diez dólares con
+sesenta y nueve centavos.
+
+15
+00:00:46,340 --> 00:00:48,150
+Y ni siquiera sabe que lo ha hecho.
+
+16
+00:00:48,520 --> 00:00:52,570
+Tres meses después, el FBI
+lo detiene en un aeropuerto.
+
+17
+00:00:53,080 --> 00:00:54,370
+Y no es por error.
+
+18
+00:00:54,500 --> 00:00:55,830
+Abrimos el expediente.
+
+19
+00:00:59,780 --> 00:01:03,430
+Para entender ese viernes hay
+que viajar unos años atrás.
+
+20
+00:01:03,860 --> 00:01:05,010
+A Estados Unidos.
+
+21
+00:01:05,600 --> 00:01:08,530
+A la agencia de espionaje
+más poderosa del planeta:
+
+22
+00:01:09,100 --> 00:01:10,550
+la NSA.
+
+23
+00:01:11,000 --> 00:01:16,070
+Allí, un equipo de hackers del gobierno
+encuentra una grieta en Windows.
+
+24
+00:01:16,700 --> 00:01:18,070
+No en una versión rara.
+
+25
+00:01:18,300 --> 00:01:19,370
+En casi todas.
+
+26
+00:01:19,580 --> 00:01:22,250
+La grieta está en una
+pieza que nadie mira.
+
+27
+00:01:22,420 --> 00:01:26,360
+La que usan los ordenadores de una
+oficina para compartir archivos e
+
+28
+00:01:26,380 --> 00:01:27,750
+impresoras entre ellos.
+
+29
+00:01:27,940 --> 00:01:31,030
+Con el mensaje adecuado, esa
+pieza te abre la puerta.
+
+30
+00:01:31,140 --> 00:01:32,190
+Sin contraseña.
+
+31
+00:01:32,340 --> 00:01:34,170
+Sin que nadie haga clic en nada.
+
+32
+00:01:34,300 --> 00:01:35,850
+Sin que el dueño se entere.
+
+33
+00:01:36,020 --> 00:01:38,950
+Los espías le ponen
+nombre: Eternal Blue.
+
+34
+00:01:39,200 --> 00:01:40,150
+Azul eterno.
+
+35
+00:01:40,320 --> 00:01:42,750
+Y lo que consiguen con él es increíble.
+
+36
+00:01:42,860 --> 00:01:45,950
+Un antiguo empleado lo comparó
+con pescar con dinamita.
+
+37
+00:01:45,980 --> 00:01:48,110
+Aquí llega la decisión
+que lo cambia todo.
+
+38
+00:01:48,200 --> 00:01:52,300
+Si avisan a Microsoft, la grieta se
+arregla y millones de personas están a
+
+39
+00:01:52,320 --> 00:01:52,840
+salvo.
+
+40
+00:01:52,860 --> 00:01:54,750
+Pero ellos pierden su dinamita.
+
+41
+00:01:54,840 --> 00:01:55,810
+Así que se callan.
+
+42
+00:01:55,900 --> 00:01:57,270
+Durante más de cinco años.
+
+43
+00:01:57,380 --> 00:02:00,880
+Es como si alguien descubriera que una
+marca de cerraduras se abre con un
+
+44
+00:02:00,900 --> 00:02:01,460
+clip.
+
+45
+00:02:01,480 --> 00:02:04,750
+Y en vez de avisar al
+fabricante, se guardara el clip.
+
+46
+00:02:05,000 --> 00:02:07,870
+El problema de guardar un clip
+así es que te lo pueden robar.
+
+47
+00:02:10,220 --> 00:02:12,110
+Agosto de dos mil dieciséis.
+
+48
+00:02:12,580 --> 00:02:15,550
+En internet aparece un grupo
+del que nadie ha oído hablar.
+
+49
+00:02:15,640 --> 00:02:17,710
+Se hacen llamar los Shadow Brokers.
+
+50
+00:02:17,840 --> 00:02:19,410
+Los corredores de las sombras.
+
+51
+00:02:19,600 --> 00:02:22,230
+Escriben en un inglés
+roto, casi de broma.
+
+52
+00:02:22,720 --> 00:02:24,430
+Pero lo que dicen no tiene gracia.
+
+53
+00:02:24,600 --> 00:02:28,010
+Aseguran que han robado las
+armas digitales de la NSA.
+
+54
+00:02:28,180 --> 00:02:29,470
+Y las ponen a la venta.
+
+55
+00:02:29,740 --> 00:02:31,850
+Para demostrarlo, regalan una muestra.
+
+56
+00:02:31,960 --> 00:02:33,710
+Los expertos la abren.
+
+57
+00:02:33,900 --> 00:02:35,030
+Y es auténtica.
+
+58
+00:02:35,320 --> 00:02:38,140
+Montan una subasta y piden
+un millón de bitcoins.
+
+59
+00:02:38,160 --> 00:02:41,370
+En aquel momento, más de
+quinientos millones de dólares.
+
+60
+00:02:41,620 --> 00:02:43,890
+¿Y sabes cuál fue la
+mejor oferta en semanas?
+
+61
+00:02:44,120 --> 00:02:45,550
+Un bitcoin y medio.
+
+62
+00:02:45,780 --> 00:02:47,630
+Unos novecientos dólares.
+
+63
+00:02:47,740 --> 00:02:48,640
+Nadie muerde.
+
+64
+00:02:48,700 --> 00:02:49,830
+Así que se enfadan.
+
+65
+00:02:50,080 --> 00:02:54,070
+Y mientras ellos se enfadan, en
+la NSA alguien hace cuentas.
+
+66
+00:02:54,480 --> 00:02:57,810
+Si han robado eso, pueden
+tener también Eternal Blue.
+
+67
+00:02:58,220 --> 00:03:02,330
+Después de cinco años de silencio, la
+agencia avisa por fin a Microsoft.
+
+68
+00:03:02,520 --> 00:03:06,480
+El catorce de marzo de dos mil
+diecisiete, Microsoft publica una
+
+69
+00:03:06,500 --> 00:03:08,070
+actualización de seguridad.
+
+70
+00:03:09,020 --> 00:03:10,310
+La marca como crítica.
+
+71
+00:03:10,460 --> 00:03:12,070
+No explica quién la ha avisado.
+
+72
+00:03:12,400 --> 00:03:15,820
+Un mes después, el catorce de abril,
+los Shadow Brokers se cansan de
+
+73
+00:03:15,840 --> 00:03:16,740
+esperar.
+
+74
+00:03:16,840 --> 00:03:18,270
+Y lo cuelgan todo en internet.
+
+75
+00:03:18,520 --> 00:03:19,320
+Gratis.
+
+76
+00:03:19,340 --> 00:03:20,910
+El arma ya está en la calle.
+
+77
+00:03:21,040 --> 00:03:22,170
+Y la vacuna también.
+
+78
+00:03:22,220 --> 00:03:23,570
+Solo hay que instalarla.
+
+79
+00:03:23,940 --> 00:03:27,230
+¿Te acuerdas de esa ventanita que
+te pide reiniciar para actualizar?
+
+80
+00:03:27,440 --> 00:03:29,090
+La que siempre dejas para mañana.
+
+81
+00:03:29,580 --> 00:03:32,270
+Pues medio mundo hizo
+exactamente lo mismo.
+
+82
+00:03:34,616 --> 00:03:36,486
+Volvemos al viernes doce de mayo.
+
+83
+00:03:36,576 --> 00:03:38,606
+Distrito Telefónica, al norte de Madrid.
+
+84
+00:03:38,776 --> 00:03:40,606
+Un campus con miles de empleados.
+
+85
+00:03:40,676 --> 00:03:42,726
+Los primeros ordenadores se bloquean.
+
+86
+00:03:42,756 --> 00:03:47,376
+En la pantalla, una ventana roja, un
+candado y dos relojes en marcha hacia
+
+87
+00:03:47,396 --> 00:03:48,096
+atrás.
+
+88
+00:03:48,116 --> 00:03:49,546
+Las reglas son claras.
+
+89
+00:03:49,716 --> 00:03:51,626
+Trescientos dólares en bitcoins.
+
+90
+00:03:51,796 --> 00:03:54,326
+Si tardas más de tres
+días, el precio se dobla.
+
+91
+00:03:54,576 --> 00:03:57,946
+Si pasan siete, dicen que no
+vuelves a ver tus archivos.
+
+92
+00:03:58,076 --> 00:04:00,566
+Y lo peor es que el virus se mueve solo.
+
+93
+00:04:00,836 --> 00:04:04,226
+Entra en un ordenador, busca
+a sus vecinos de red y salta.
+
+94
+00:04:04,316 --> 00:04:06,326
+No necesita que nadie abra un correo.
+
+95
+00:04:06,436 --> 00:04:09,526
+Los responsables de seguridad
+toman una decisión drástica.
+
+96
+00:04:09,676 --> 00:04:12,446
+Si no puedes parar el
+incendio, quítale el oxígeno.
+
+97
+00:04:12,656 --> 00:04:16,326
+A los empleados les llega un aviso
+con un asunto que no deja dudas.
+
+98
+00:04:16,456 --> 00:04:17,256
+Urgente.
+
+99
+00:04:17,276 --> 00:04:18,486
+Apaga tu ordenador.
+
+100
+00:04:18,676 --> 00:04:20,146
+Que nadie lo vuelva a encender.
+
+101
+00:04:20,296 --> 00:04:21,806
+Fuera el móvil de la wifi.
+
+102
+00:04:21,896 --> 00:04:25,616
+Y según contaron algunos trabajadores,
+hasta les pidieron quitar la
+
+103
+00:04:25,636 --> 00:04:27,026
+batería a los portátiles.
+
+104
+00:04:27,116 --> 00:04:28,446
+Imagina la escena.
+
+105
+00:04:28,756 --> 00:04:32,576
+Una de las mayores empresas de
+telecomunicaciones del mundo, un viernes
+
+106
+00:04:32,596 --> 00:04:35,046
+por la mañana, con las
+pantallas en negro.
+
+107
+00:04:35,376 --> 00:04:37,906
+El miedo se contagia más
+rápido que el virus.
+
+108
+00:04:38,036 --> 00:04:40,786
+Iberdrola, Gas Natural, Vodafone.
+
+109
+00:04:41,356 --> 00:04:45,376
+Otras grandes empresas cortan sus
+conexiones o apagan equipos por si
+
+110
+00:04:45,396 --> 00:04:45,956
+acaso.
+
+111
+00:04:45,976 --> 00:04:49,376
+Hasta Chema Alonso, el hacker más
+famoso de España y directivo de
+
+112
+00:04:49,396 --> 00:04:53,146
+Telefónica, tiene que dejar sus
+vacaciones para sumarse a la defensa.
+
+113
+00:04:53,236 --> 00:04:56,126
+Los clientes siguen teniendo
+teléfono e internet.
+
+114
+00:04:56,416 --> 00:04:58,466
+El golpe se queda en la red interna.
+
+115
+00:04:58,796 --> 00:05:02,406
+Pero el equipo tardará noventa y seis
+horas en revisar los ordenadores,
+
+116
+00:05:02,496 --> 00:05:03,506
+uno por uno.
+
+117
+00:05:03,976 --> 00:05:05,846
+En España el susto es enorme.
+
+118
+00:05:06,076 --> 00:05:09,996
+Pero a esa misma hora, en Inglaterra,
+lo que está en juego ya no son
+
+119
+00:05:10,016 --> 00:05:10,916
+archivos.
+
+120
+00:05:13,256 --> 00:05:14,806
+Un hospital de Londres.
+
+121
+00:05:15,356 --> 00:05:18,866
+Un hombre lleva diez meses
+esperando una operación de corazón.
+
+122
+00:05:19,136 --> 00:05:20,166
+Hoy es el día.
+
+123
+00:05:20,736 --> 00:05:23,086
+Ya está preparado para
+entrar en quirófano.
+
+124
+00:05:23,516 --> 00:05:27,266
+A la una y media de la tarde, le
+dicen que se tiene que ir a casa.
+
+125
+00:05:27,436 --> 00:05:30,086
+El hospital no puede
+consultar su base de datos.
+
+126
+00:05:30,196 --> 00:05:34,246
+Y sin ella, si hace falta una
+transfusión, no se pueden arriesgar.
+
+127
+00:05:34,356 --> 00:05:38,986
+En los pasillos, los médicos apagan
+ordenadores y sacan papel y bolígrafo.
+
+128
+00:05:39,176 --> 00:05:40,786
+No hay historiales.
+
+129
+00:05:40,916 --> 00:05:42,366
+No hay radiografías.
+
+130
+00:05:42,536 --> 00:05:44,426
+No funcionan ni los correos.
+
+131
+00:05:44,596 --> 00:05:47,586
+Cinco hospitales tienen
+que desviar sus urgencias.
+
+132
+00:05:47,976 --> 00:05:51,546
+Las ambulancias dan media vuelta,
+buscando otro sitio al que ir.
+
+133
+00:05:51,856 --> 00:05:54,566
+La auditoría oficial hizo
+las cuentas después.
+
+134
+00:05:55,016 --> 00:05:58,746
+Uno de cada tres grupos hospitalarios
+de Inglaterra, afectado.
+
+135
+00:05:59,136 --> 00:06:01,526
+Y unas diecinueve mil citas canceladas.
+
+136
+00:06:01,756 --> 00:06:04,266
+La misma auditoría dice
+algo que duele más.
+
+137
+00:06:04,476 --> 00:06:06,226
+No fue un ataque sofisticado.
+
+138
+00:06:06,376 --> 00:06:08,866
+Se podía haber evitado
+con medidas básicas.
+
+139
+00:06:09,256 --> 00:06:12,606
+Los avisos para actualizar
+habían llegado semanas antes.
+
+140
+00:06:12,816 --> 00:06:14,766
+Y ningún hospital pagó el rescate.
+
+141
+00:06:17,216 --> 00:06:19,326
+A estas alturas, el
+virus ya tiene nombre.
+
+142
+00:06:19,376 --> 00:06:20,306
+Wanna Cry.
+
+143
+00:06:20,556 --> 00:06:21,456
+¿Quieres llorar?
+
+144
+00:06:21,576 --> 00:06:24,346
+Y lo que lo hace tan salvaje
+es que son dos cosas en una.
+
+145
+00:06:24,736 --> 00:06:26,446
+La primera es un secuestrador.
+
+146
+00:06:26,676 --> 00:06:30,986
+Entra, cifra tus documentos, tus
+fotos, tus trabajos, y pide dinero.
+
+147
+00:06:31,196 --> 00:06:33,346
+Secuestradores así había muchos.
+
+148
+00:06:33,656 --> 00:06:36,486
+Pero casi todos necesitaban
+que tú metieras la pata.
+
+149
+00:06:36,656 --> 00:06:39,786
+Que abrieras un archivo,
+que pincharas en un enlace.
+
+150
+00:06:40,136 --> 00:06:43,646
+La segunda pieza es la
+dinamita de la NSA.
+
+151
+00:06:43,856 --> 00:06:44,786
+Eternal Blue.
+
+152
+00:06:45,176 --> 00:06:48,126
+Con ella, el secuestrador
+aprende a caminar solo.
+
+153
+00:06:48,596 --> 00:06:52,436
+Un ordenador infectado llama a la
+puerta de otros ordenadores, dentro de
+
+154
+00:06:52,456 --> 00:06:54,646
+la oficina y por todo internet.
+
+155
+00:06:55,096 --> 00:06:57,606
+Si uno no está actualizado, entra.
+
+156
+00:06:57,936 --> 00:07:00,666
+Y ese nuevo empieza a
+llamar a más puertas.
+
+157
+00:07:00,756 --> 00:07:02,286
+Uno infecta a diez.
+
+158
+00:07:02,536 --> 00:07:03,726
+Diez, a cien.
+
+159
+00:07:03,976 --> 00:07:05,286
+Cien, a mil.
+
+160
+00:07:05,616 --> 00:07:08,886
+En pocas horas, el mapa del
+mundo se llena de puntos rojos.
+
+161
+00:07:09,416 --> 00:07:11,606
+Renault detiene fábricas en Francia.
+
+162
+00:07:11,996 --> 00:07:16,366
+En Alemania, los paneles de las
+estaciones de tren muestran el candado.
+
+163
+00:07:16,496 --> 00:07:18,886
+En Rusia cae el Ministerio del Interior.
+
+164
+00:07:19,316 --> 00:07:22,226
+FedEx reconoce problemas
+en Estados Unidos.
+
+165
+00:07:22,436 --> 00:07:25,586
+Y casi todos los afectados
+tenían algo en común.
+
+166
+00:07:25,976 --> 00:07:28,146
+No eran ordenadores prehistóricos.
+
+167
+00:07:28,416 --> 00:07:31,246
+El noventa y ocho por
+ciento usaba Windows siete.
+
+168
+00:07:31,716 --> 00:07:35,006
+Un sistema con la vacuna
+disponible desde hacía dos meses.
+
+169
+00:07:37,275 --> 00:07:38,175
+Ilfracombe.
+
+170
+00:07:38,375 --> 00:07:41,875
+Un pueblo de la costa de Inglaterra,
+con playa, gaviotas y olas para hacer
+
+171
+00:07:41,895 --> 00:07:42,615
+surf.
+
+172
+00:07:42,635 --> 00:07:45,125
+Aquí vive, con sus
+padres, Marcus Hutchins.
+
+173
+00:07:45,455 --> 00:07:48,575
+Tiene veintidós años y trabaja para
+una empresa de seguridad de Los
+
+174
+00:07:48,595 --> 00:07:50,465
+Ángeles, sin moverse de su cuarto.
+
+175
+00:07:51,195 --> 00:07:54,585
+Su especialidad es abrir virus por
+la mitad para ver cómo funcionan.
+
+176
+00:07:54,735 --> 00:07:56,785
+En internet casi nadie conoce su cara.
+
+177
+00:07:57,195 --> 00:08:01,865
+Firma como Malware Tech, y su
+avatar es un gato con gafas de sol.
+
+178
+00:08:02,295 --> 00:08:04,465
+Ese viernes está de vacaciones.
+
+179
+00:08:04,715 --> 00:08:08,115
+Se levanta a las diez, mira las alertas
+por costumbre, no ve nada raro, y
+
+180
+00:08:08,135 --> 00:08:09,505
+se va a comer con un amigo.
+
+181
+00:08:09,795 --> 00:08:11,085
+Vuelve a las dos y media.
+
+182
+00:08:11,255 --> 00:08:12,155
+Se sienta.
+
+183
+00:08:12,315 --> 00:08:14,845
+Y se encuentra con que
+medio país está ardiendo.
+
+184
+00:08:15,075 --> 00:08:17,705
+Hospital tras hospital, el mismo virus.
+
+185
+00:08:18,035 --> 00:08:19,425
+Se acabaron las vacaciones.
+
+186
+00:08:19,855 --> 00:08:23,235
+Le pide una muestra a un colega, y
+la suelta dentro de una máquina de
+
+187
+00:08:23,255 --> 00:08:24,115
+pruebas.
+
+188
+00:08:24,135 --> 00:08:27,825
+Una jaula digital, donde un virus
+puede hacer lo que quiera sin escapar.
+
+189
+00:08:28,095 --> 00:08:30,185
+Y entonces ve una cosa rarísima.
+
+190
+00:08:32,595 --> 00:08:36,195
+Antes de hacer nada, antes de cifrar
+un solo archivo, el virus intenta
+
+191
+00:08:36,215 --> 00:08:37,465
+visitar una página web.
+
+192
+00:08:37,555 --> 00:08:38,565
+Y no una cualquiera.
+
+193
+00:08:38,755 --> 00:08:41,325
+Una dirección larguísima,
+sin ningún sentido.
+
+194
+00:08:41,475 --> 00:08:44,605
+Como si alguien hubiera aporreado
+el teclado con las dos manos.
+
+195
+00:08:45,235 --> 00:08:47,605
+Marcus comprueba quién
+es el dueño de esa web.
+
+196
+00:08:47,855 --> 00:08:48,825
+Y no es de nadie.
+
+197
+00:08:49,015 --> 00:08:50,465
+Esa dirección no existe.
+
+198
+00:08:50,635 --> 00:08:52,365
+Para él, esto es rutina.
+
+199
+00:08:52,655 --> 00:08:55,185
+Muchos virus llaman a casa
+para recibir órdenes.
+
+200
+00:08:55,315 --> 00:08:59,055
+Si compras la casa antes que ellos,
+puedes escuchar las llamadas y ver a
+
+201
+00:08:59,075 --> 00:09:00,145
+quién han infectado.
+
+202
+00:09:00,295 --> 00:09:01,965
+Así que saca la tarjeta.
+
+203
+00:09:02,275 --> 00:09:04,785
+Diez dólares con sesenta
+y nueve centavos.
+
+204
+00:09:05,375 --> 00:09:06,745
+Y registra el dominio.
+
+205
+00:09:07,075 --> 00:09:10,915
+Al instante, miles de ordenadores de
+todo el planeta empiezan a llamar a
+
+206
+00:09:10,935 --> 00:09:11,835
+su puerta.
+
+207
+00:09:12,035 --> 00:09:14,025
+Marcus monta un mapa en directo.
+
+208
+00:09:14,355 --> 00:09:16,245
+Y avisa a todo el que puede.
+
+209
+00:09:16,795 --> 00:09:19,525
+Son poco más de las cuatro
+de la tarde en Inglaterra.
+
+210
+00:09:20,135 --> 00:09:24,245
+Y el virus más rápido del mundo
+acaba de frenarse en seco.
+
+211
+00:09:24,595 --> 00:09:26,405
+Pero Marcus todavía no lo sabe.
+
+212
+00:09:26,855 --> 00:09:29,865
+Y lo que viene ahora es lo
+contrario de una celebración.
+
+213
+00:09:32,395 --> 00:09:36,335
+Hacia las seis y media, un compañero
+revisa el código y le da la peor
+
+214
+00:09:36,355 --> 00:09:37,385
+noticia posible.
+
+215
+00:09:37,515 --> 00:09:41,555
+Cree que el virus se activa precisamente
+porque alguien ha registrado ese
+
+216
+00:09:41,575 --> 00:09:42,255
+dominio.
+
+217
+00:09:42,275 --> 00:09:43,385
+Párate a pensarlo.
+
+218
+00:09:43,575 --> 00:09:47,545
+Significa que él, intentando
+ayudar, habría apretado el botón.
+
+219
+00:09:47,735 --> 00:09:49,765
+Que los hospitales serían culpa suya.
+
+220
+00:09:49,895 --> 00:09:52,145
+Marcus vuelve a la jaula a toda prisa.
+
+221
+00:09:52,315 --> 00:09:55,125
+Suelta el virus otra vez,
+con el dominio funcionando.
+
+222
+00:09:55,355 --> 00:09:56,055
+Y espera.
+
+223
+00:09:56,075 --> 00:09:56,985
+No pasa nada.
+
+224
+00:09:57,155 --> 00:10:00,705
+El virus mira la web, ve que
+existe, y se apaga solo.
+
+225
+00:10:00,895 --> 00:10:02,465
+Ahora la prueba contraria.
+
+226
+00:10:02,655 --> 00:10:05,645
+Hace que su ordenador crea
+que la web no existe.
+
+227
+00:10:05,695 --> 00:10:06,665
+Suelta el virus.
+
+228
+00:10:06,695 --> 00:10:08,665
+Y en un segundo, todo cifrado.
+
+229
+00:10:08,795 --> 00:10:10,345
+Él mismo lo contó después.
+
+230
+00:10:10,515 --> 00:10:14,265
+Imagínate a un hombre adulto dando
+saltos de alegría por su habitación,
+
+231
+00:10:14,395 --> 00:10:17,345
+porque un virus le acaba de
+secuestrar el ordenador.
+
+232
+00:10:17,375 --> 00:10:18,385
+Era un interruptor.
+
+233
+00:10:18,415 --> 00:10:20,005
+Si la web no existe, ataca.
+
+234
+00:10:20,135 --> 00:10:21,905
+Si la web existe, se detiene.
+
+235
+00:10:21,995 --> 00:10:23,985
+Y él la había encendido sin saberlo.
+
+236
+00:10:24,235 --> 00:10:27,465
+¿Por qué alguien pondría un botón
+de apagado en su propia arma?
+
+237
+00:10:27,735 --> 00:10:30,085
+La explicación que da
+Marcus es preciosa.
+
+238
+00:10:30,575 --> 00:10:32,925
+Seguramente era un truco
+para no ser descubierto.
+
+239
+00:10:33,195 --> 00:10:34,145
+Y les salió fatal.
+
+240
+00:10:34,515 --> 00:10:38,355
+El virus quería saber si estaba en el
+mundo real o encerrado en una jaula
+
+241
+00:10:38,375 --> 00:10:39,275
+de laboratorio.
+
+242
+00:10:39,495 --> 00:10:43,265
+El detalle de cómo lo intentaba lo
+tienes en uno de los Shorts del canal.
+
+243
+00:10:43,595 --> 00:10:44,845
+Lo importante es esto.
+
+244
+00:10:45,035 --> 00:10:49,455
+Desde ese momento, cada copia nueva
+del virus que preguntaba por esa web
+
+245
+00:10:49,475 --> 00:10:50,705
+se creía atrapada.
+
+246
+00:10:50,875 --> 00:10:51,775
+Y se dormía.
+
+247
+00:10:54,072 --> 00:10:57,822
+Ojo, porque los ordenadores ya
+secuestrados seguían secuestrados.
+
+248
+00:10:58,012 --> 00:11:01,542
+Y el interruptor solo funcionaba
+mientras esa web siguiera en pie.
+
+249
+00:11:02,012 --> 00:11:02,912
+Piénsalo.
+
+250
+00:11:03,012 --> 00:11:06,582
+Una sola página web, mantenida por
+un puñado de personas sin dormir,
+
+251
+00:11:06,632 --> 00:11:09,122
+sujetando la puerta para
+que no entre el monstruo.
+
+252
+00:11:09,732 --> 00:11:11,122
+Y alguien intenta tirarla.
+
+253
+00:11:11,752 --> 00:11:15,692
+Otros hackers lanzan contra el dominio
+un ejército de cámaras y routers
+
+254
+00:11:15,712 --> 00:11:16,612
+infectados.
+
+255
+00:11:17,452 --> 00:11:18,452
+No ganan nada.
+
+256
+00:11:18,472 --> 00:11:20,462
+Lo hacen por ver arder el mundo.
+
+257
+00:11:20,952 --> 00:11:21,962
+Por si fuera poco,
+
+258
+00:11:22,672 --> 00:11:25,702
+la policía francesa se lleva
+dos de sus servidores.
+
+259
+00:11:25,812 --> 00:11:29,322
+En plena confusión, creen que esa
+web está propagando el virus.
+
+260
+00:11:29,472 --> 00:11:33,362
+Su compañero Jamie Hankins trabaja
+noventa y dos horas en cinco días.
+
+261
+00:11:33,512 --> 00:11:35,762
+Duerme en el sofá con
+el portátil abierto.
+
+262
+00:11:35,872 --> 00:11:39,872
+Sentado en su mesa, su pulsera marca
+ciento cuarenta pulsaciones por
+
+263
+00:11:39,892 --> 00:11:40,472
+minuto.
+
+264
+00:11:40,492 --> 00:11:44,472
+En solo dos días, el interruptor evita
+que el virus estalle cerca de un
+
+265
+00:11:44,492 --> 00:11:45,462
+millón de veces.
+
+266
+00:11:45,512 --> 00:11:47,942
+Y la web no se cae ni un segundo.
+
+267
+00:11:48,132 --> 00:11:52,602
+Mientras tanto, los periódicos británicos
+averiguan quién es Malware Tech.
+
+268
+00:11:52,732 --> 00:11:54,602
+Su cara sale en las portadas.
+
+269
+00:11:54,752 --> 00:11:56,142
+El héroe accidental.
+
+270
+00:11:56,272 --> 00:11:57,822
+El chico que salvó internet.
+
+271
+00:11:57,932 --> 00:11:59,102
+Él no quería fama.
+
+272
+00:11:59,272 --> 00:12:01,502
+Y tenía una buena razón
+para no quererla.
+
+273
+00:12:03,852 --> 00:12:05,842
+Pero antes, la gran pregunta.
+
+274
+00:12:06,032 --> 00:12:07,502
+¿Quién soltó Wanna Cry?
+
+275
+00:12:07,612 --> 00:12:10,122
+Lo primero que sorprende
+es lo mal que lo cobraron.
+
+276
+00:12:10,192 --> 00:12:13,002
+Solo tres monederos de
+bitcoin para todo el planeta.
+
+277
+00:12:13,032 --> 00:12:15,762
+Así era casi imposible
+saber quién había pagado.
+
+278
+00:12:15,852 --> 00:12:18,362
+La gente se dio cuenta y dejó de pagar.
+
+279
+00:12:18,412 --> 00:12:21,322
+En total, unos ciento
+cuarenta mil dólares.
+
+280
+00:12:21,432 --> 00:12:25,802
+Para uno de los mayores ataques
+de la historia, una miseria.
+
+281
+00:12:26,252 --> 00:12:30,002
+Los investigadores comparan el
+código con el de ataques anteriores.
+
+282
+00:12:30,172 --> 00:12:34,422
+Y aparece un viejo conocido de
+este canal: el grupo Lazarus.
+
+283
+00:12:34,612 --> 00:12:35,452
+¿Te suena?
+
+284
+00:12:35,472 --> 00:12:39,172
+Son los mismos a los que se acusa
+de intentar robar mil millones de
+
+285
+00:12:39,192 --> 00:12:41,002
+dólares al Banco de Bangladesh.
+
+286
+00:12:41,512 --> 00:12:43,082
+El Expediente número uno.
+
+287
+00:12:43,372 --> 00:12:48,092
+En diciembre de dos mil diecisiete,
+Estados Unidos y Reino Unido señalan
+
+288
+00:12:48,112 --> 00:12:50,062
+oficialmente a Corea del Norte.
+
+289
+00:12:50,172 --> 00:12:54,412
+Y en dos mil dieciocho, la justicia
+estadounidense pone nombre a un
+
+290
+00:12:54,432 --> 00:12:56,462
+acusado: Park Jin Hyok.
+
+291
+00:12:56,732 --> 00:13:00,372
+Según la acusación, es un programador
+que trabajaba para una empresa
+
+292
+00:13:00,392 --> 00:13:01,582
+tapadera del régimen.
+
+293
+00:13:01,712 --> 00:13:03,522
+Corea del Norte lo niega todo.
+
+294
+00:13:03,712 --> 00:13:05,742
+Y Park nunca ha pisado un tribunal.
+
+295
+00:13:05,912 --> 00:13:07,162
+Así que recapitula.
+
+296
+00:13:07,392 --> 00:13:11,692
+Un arma fabricada por espías americanos,
+robada por un grupo misterioso y
+
+297
+00:13:11,712 --> 00:13:15,082
+disparada, según Washington,
+por Corea del Norte.
+
+298
+00:13:15,272 --> 00:13:18,262
+Y las víctimas, enfermos
+de un hospital inglés.
+
+299
+00:13:20,592 --> 00:13:22,482
+Agosto de dos mil diecisiete.
+
+300
+00:13:22,632 --> 00:13:24,422
+Han pasado menos de tres meses.
+
+301
+00:13:24,612 --> 00:13:28,122
+Marcus viaja a Las Vegas, a la
+mayor reunión de hackers del mundo.
+
+302
+00:13:28,292 --> 00:13:31,062
+Todos quieren conocer al
+chico que paró Wanna Cry.
+
+303
+00:13:31,272 --> 00:13:34,182
+Son días de fiesta y
+de casas con piscina.
+
+304
+00:13:34,452 --> 00:13:36,782
+Al terminar, se va al aeropuerto.
+
+305
+00:13:37,132 --> 00:13:40,202
+Está en la sala de espera,
+a punto de volver a casa.
+
+306
+00:13:40,612 --> 00:13:42,222
+Se le acercan unos agentes.
+
+307
+00:13:42,852 --> 00:13:44,342
+Le piden que les acompañe.
+
+308
+00:13:44,692 --> 00:13:46,282
+Él piensa que será por el virus.
+
+309
+00:13:46,472 --> 00:13:47,462
+No es por el virus.
+
+310
+00:13:47,672 --> 00:13:49,322
+Al menos, no por ese.
+
+311
+00:13:49,612 --> 00:13:52,862
+El FBI le pregunta por un
+programa llamado Kronos.
+
+312
+00:13:53,392 --> 00:13:57,112
+Un virus que roba contraseñas de
+bancos, vendido durante años en los
+
+313
+00:13:57,132 --> 00:13:58,822
+rincones oscuros de internet.
+
+314
+00:13:59,172 --> 00:14:01,162
+Y aquí la historia del héroe se rompe.
+
+315
+00:14:01,612 --> 00:14:04,962
+Porque la primera línea de Kronos
+no la escribió un mafioso.
+
+316
+00:14:05,332 --> 00:14:06,942
+La escribió Marcus.
+
+317
+00:14:07,212 --> 00:14:09,372
+Empezó de adolescente,
+en foros de hackers.
+
+318
+00:14:09,392 --> 00:14:11,302
+No robaba a nadie, solo programaba.
+
+319
+00:14:11,432 --> 00:14:13,122
+O eso se decía a sí mismo.
+
+320
+00:14:13,312 --> 00:14:17,352
+Un desconocido le encargaba piezas,
+él las hacía, y el desconocido las
+
+321
+00:14:17,372 --> 00:14:18,052
+vendía.
+
+322
+00:14:18,072 --> 00:14:19,382
+Con los años quiso dejarlo.
+
+323
+00:14:19,612 --> 00:14:23,892
+Cambió de bando, abrió un blog, y se
+dedicó a destripar los mismos virus
+
+324
+00:14:23,912 --> 00:14:25,482
+que antes ayudaba a crear.
+
+325
+00:14:25,552 --> 00:14:27,202
+Pero internet no olvida.
+
+326
+00:14:27,652 --> 00:14:29,042
+Y fíjate qué casualidad.
+
+327
+00:14:29,252 --> 00:14:33,632
+Esa misma semana, de madrugada, alguien
+vacía los tres monederos de Wanna
+
+328
+00:14:33,652 --> 00:14:34,172
+Cry.
+
+329
+00:14:34,192 --> 00:14:36,642
+Los ciento cuarenta mil
+dólares desaparecen.
+
+330
+00:14:36,772 --> 00:14:38,602
+Nadie detuvo a nadie por eso.
+
+331
+00:14:40,849 --> 00:14:42,559
+Marcus sale bajo fianza.
+
+332
+00:14:42,649 --> 00:14:45,939
+Treinta mil dólares que pone una
+pareja de la comunidad hacker.
+
+333
+00:14:46,389 --> 00:14:48,719
+Pero no puede salir de Estados Unidos.
+
+334
+00:14:49,109 --> 00:14:53,179
+Pasa casi dos años en Los Ángeles,
+lejos de su familia, esperando.
+
+335
+00:14:53,509 --> 00:14:54,899
+Al principio lo niega.
+
+336
+00:14:55,269 --> 00:14:59,559
+Luego, en abril de dos mil diecinueve,
+se declara culpable de dos cargos.
+
+337
+00:14:59,749 --> 00:15:03,629
+Escribe que se arrepiente, y que
+acepta toda la responsabilidad por sus
+
+338
+00:15:03,649 --> 00:15:04,409
+errores.
+
+339
+00:15:04,429 --> 00:15:07,219
+Se enfrenta a una pena de
+hasta diez años de cárcel.
+
+340
+00:15:07,569 --> 00:15:10,339
+Veintiséis de julio de
+dos mil diecinueve.
+
+341
+00:15:10,469 --> 00:15:11,369
+Milwaukee.
+
+342
+00:15:11,449 --> 00:15:15,199
+El juez se llama Stadtmueller, y
+tiene delante una pregunta imposible.
+
+343
+00:15:15,429 --> 00:15:17,639
+¿Cuánto pesa lo que hizo de adolescente?
+
+344
+00:15:17,769 --> 00:15:19,939
+¿Y cuánto pesa haber parado Wanna Cry?
+
+345
+00:15:20,129 --> 00:15:24,129
+El juez le dice que, antes incluso
+de que lo detuvieran, él ya había
+
+346
+00:15:24,149 --> 00:15:25,319
+cambiado de camino.
+
+347
+00:15:25,509 --> 00:15:29,289
+Y que frenar aquel ataque pesa mucho
+más que los dos virus que ayudó a
+
+348
+00:15:29,309 --> 00:15:30,089
+crear.
+
+349
+00:15:30,109 --> 00:15:32,119
+Sentencia: tiempo cumplido.
+
+350
+00:15:32,409 --> 00:15:34,139
+Un año de libertad vigilada.
+
+351
+00:15:34,429 --> 00:15:36,779
+Marcus sale del tribunal
+por su propio pie.
+
+352
+00:15:39,129 --> 00:15:42,959
+Hoy, Marcus Hutchins sigue haciendo
+lo mismo que aquel viernes.
+
+353
+00:15:43,069 --> 00:15:46,399
+Trabaja en ciberseguridad,
+abriendo virus por la mitad.
+
+354
+00:15:46,609 --> 00:15:48,399
+Y Wanna Cry no ha muerto.
+
+355
+00:15:48,709 --> 00:15:53,739
+Un año después del ataque, una variante
+obligó a parar fábricas de TSMC,
+
+356
+00:15:53,849 --> 00:15:56,459
+el gigante que fabrica
+los chips de medio mundo.
+
+357
+00:15:56,569 --> 00:16:01,209
+En un solo mes de dos mil diecinueve,
+dos años más tarde, el interruptor
+
+358
+00:16:01,229 --> 00:16:04,059
+todavía evitó unos sesenta
+millones de intentos.
+
+359
+00:16:04,189 --> 00:16:08,309
+Sesenta millones de veces, un ordenador
+sin actualizar preguntó si aquella
+
+360
+00:16:08,329 --> 00:16:10,759
+web absurda seguía existiendo.
+
+361
+00:16:10,889 --> 00:16:12,479
+Y la web contestó que sí.
+
+362
+00:16:12,649 --> 00:16:14,899
+Esa es la lección de este expediente.
+
+363
+00:16:15,089 --> 00:16:18,059
+El ataque que paralizó el
+mundo no necesitó un genio.
+
+364
+00:16:18,149 --> 00:16:21,579
+Necesitó que mucha gente dejara
+una actualización para mañana.
+
+365
+00:16:21,729 --> 00:16:26,009
+Y para frenarlo hizo falta un chico
+con curiosidad, diez dólares, y un
+
+366
+00:16:26,029 --> 00:16:27,759
+pasado que no había contado a nadie.
+
+367
+00:16:28,269 --> 00:16:30,219
+Ahora te toca a ti ser el juez.
+
+368
+00:16:30,349 --> 00:16:31,459
+¿Héroe o culpable?
+
+369
+00:16:31,689 --> 00:16:33,419
+¿Qué sentencia le habrías puesto tú?
+
+370
+00:16:33,649 --> 00:16:35,079
+Te leo en los comentarios.
+
+371
+00:16:36,200 --> 00:16:38,100
+Este archivo ha sido cerrado.
+
+372
+00:16:38,400 --> 00:16:42,350
+Si quieres acceder a los próximos
+expedientes desclasificados de la red,
+
+373
+00:16:42,550 --> 00:16:44,350
+suscríbete a Expediente Root
+
+374
+00:16:44,450 --> 00:16:46,200
+y deja tu marca en el sistema.
+
+375
+00:16:46,350 --> 00:16:48,450
+Nos vemos en el siguiente registro.
+
